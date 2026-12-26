@@ -5,7 +5,7 @@
 <h3>
   <a href="https://link.springer.com/chapter/10.1007/978-3-032-37393-9_10">Paper</a> |
   <a href="https://arxiv.org/abs/2607.18801">arXiv</a> |
-  <a href="https://inkmindspace.github.io/ZeroSplat/">Project Page</a> |
+  <a href="https://jiayuding031020.github.io/ZeroSplat/">Project Page</a> |
   <a href="https://huggingface.co/datasets/jiayuttkx/GR-LERF">GR-LERF</a> |
   <a href="https://huggingface.co/datasets/jiayuttkx/GR-ScanNet">GR-ScanNet</a>
 </h3>
@@ -27,7 +27,7 @@ This repository provides the inference pipeline, benchmark evaluation scripts, a
 Use a CUDA-capable environment with PyTorch, a compatible CUDA toolkit, and a C++ compiler. Install PyTorch for your system first, following the [official instructions](https://pytorch.org/get-started/locally/). The CUDA extensions below must match that environment.
 
 ```bash
-git clone https://github.com/InkMindSpace/ZeroSplat.git
+git clone https://github.com/JiayuDing031020/ZeroSplat.git
 cd ZeroSplat
 
 # Run these commands inside your PyTorch + CUDA environment.
@@ -399,7 +399,7 @@ If you use ZeroSplat in your research, please cite the [published ECCV 2026 pape
 
 ## 7. Contact and Troubleshooting
 
-For code questions or reproducibility issues, open a [GitHub issue](https://github.com/InkMindSpace/ZeroSplat/issues).
+For code questions or reproducibility issues, open a [GitHub issue](https://github.com/JiayuDing031020/ZeroSplat/issues).
 
 - **CUDA extension import errors:** build all three extensions with the same Python, PyTorch, and CUDA environment used for the pipeline.
 - **Python source decoding errors:** the current `arguments/__init__.py` contains non-UTF-8 bytes. An encoding conversion is needed if Python rejects that file; dependency installation does not fix source encoding.
